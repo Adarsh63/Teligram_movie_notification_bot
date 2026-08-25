@@ -1,0 +1,103 @@
+<!DOCTYPE html><html lang="en-IN"><head><title>ALLU Cinemas: Kokapet | Movie Showtimes &amp; Ticket Booking Near You in Hyderabad - BookMyShow</title><meta name="description" content="Check out movie ticket rates and show timings at ALLU Cinemas: Kokapet. Book tickets online for latest movies near you in Hyderabad on BookMyShow."/><meta name="keywords" content="ALLU Cinemas: Kokapet, ALLU Cinemas: Kokapet tickets, movie tickets Hyderabad, Hyderabad Cinema Halls, Show Timings, Film Showtimes, rates, prices"/><meta name="color-scheme" content="light only"/><link rel="canonical" href="https://in.bookmyshow.com/cinemas/hyderabad/allu-cinemas-kokapet/buytickets/ALUC/20260802" /><meta charSet="UTF-8"/><meta name="viewport" content="width=device-width, height=device-height, initial-scale=1.0, user-scalable=no, minimum-scale=1.0, maximum-scale=1.0"/><meta name="mobile-web-app-capable" content="yes"/><meta name="apple-mobile-web-app-capable" content="yes"/><meta name="apple-mobile-web-app-status-bar-style" content="white"/><meta name="apple-mobile-web-app-title" content="BookMyShow"/><meta name="theme-color" content="#FFFFFF"/><meta content="165665113451029" property="fb:app_id"/><meta http-equiv="x-ua-compatible" content="ie=edge"/><meta property="og:site_name" content="BookMyShow"/><meta name="twitter:card" content="summary_large_image"/><meta name="twitter:site" content="BookMyShow"/><meta property="og:title" content=""/><meta name="twitter:title" content=""/><meta property="og:url" content=""/><meta property="og:image" content=""/><meta property="twitter:image" content=""/><meta property="og:type" content=""/><style>
+				@font-face {
+					font-family: 'Roboto';
+					font-display: swap;
+					font-style: normal;
+					font-weight: 300;
+					src: local('Roboto Light'), local('Roboto-Light');
+				}
+
+				@font-face {
+					font-family: 'Roboto';
+					font-display: swap;
+					font-style: normal;
+					font-weight: 400;
+					src: local('Roboto'), local('Roboto-Regular');
+				}
+
+				@font-face {
+					font-family: 'Roboto';
+					font-display: swap;
+					font-style: normal;
+					font-weight: 500;
+					src: local('Roboto Medium'), local('Roboto-Medium');
+				}
+
+				@font-face {
+					font-family: 'Roboto';
+					font-display: swap;
+					font-style: normal;
+					font-weight: 700;
+					src: local('Roboto Bold'), local('Roboto-Bold');
+				}
+			</style><link rel="preconnect" href="//web-assets-in.bmscdn.com" crossorigin="anonymous"/><link rel="preconnect" href="https://in.bmscdn.com" crossorigin="anonymous"/><link rel="preconnect" href="https://assets-in.bmscdn.com" crossorigin="anonymous"/><link rel="preconnect" href="//fonts.googleapis.com" crossorigin="anonymous"/><link rel="preconnect" href="//fonts.gstatic.com" crossorigin="anonymous"/><link rel="dns-prefetch" href="//securepubads.g.doubleclick.net"/><link rel="dns-prefetch" href="//www.googletagmanager.com"/><link rel="dns-prefetch" href="//cdn.branch.io"/><link rel="preload" as="style" href="//fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&amp;display=swap" crossorigin="anonymous" id="google-fonts-preload"/><script>
+							(function() {
+								var link = document.getElementById('google-fonts-preload');
+								if (link && link.rel === 'preload') {
+									link.onload = function() {
+										this.onload = null;
+										this.rel = 'stylesheet';
+									};
+								}
+							})();
+						</script><link rel="shortcut icon" href="https://assets-in.bmscdn.com/webin/common/favicon.ico" type="image/x-icon"/><link rel="apple-touch-icon" href="https://assets-in.bmscdn.com/m6/images/icons/new-logo-152.png" sizes="152x152"/><link rel="apple-touch-icon" href="https://assets-in.bmscdn.com/m6/images/icons/new-logo-167.png" sizes="167x167"/><link rel="apple-touch-icon" href="https://assets-in.bmscdn.com/m6/images/icons/new-logo-180.png" sizes="180x180"/><link rel="apple-touch-startup-image" href="https://assets-in.bmscdn.com/m6/images/icons/apple-launch-750x1334.png" media="(device-width: 375px) and (device-height: 667px) and (-webkit-device-pixel-ratio: 2)"/><link rel="apple-touch-startup-image" href="https://assets-in.bmscdn.com/m6/images/icons/apple-launch-828x1792.png" media="(device-width: 414px) and (device-height: 896px) and (-webkit-device-pixel-ratio: 2)"/><link rel="apple-touch-startup-image" href="https://assets-in.bmscdn.com/m6/images/icons/apple-launch-1125x2436.png" media="(device-width: 375px) and (device-height: 812px) and (-webkit-device-pixel-ratio: 3)"/><link rel="apple-touch-startup-image" href="https://assets-in.bmscdn.com/m6/images/icons/apple-launch-1242x2208.png" media="(device-width: 414px) and (device-height: 736px) and (-webkit-device-pixel-ratio: 3)"/><link rel="apple-touch-startup-image" href="https://assets-in.bmscdn.com/m6/images/icons/apple-launch-1242x2688.png" media="(device-width: 414px) and (device-height: 896px) and (-webkit-device-pixel-ratio: 3)"/><link rel="manifest" href="/chunks/manifest.json"/><link data-chunk="app" rel="preload" as="script" href="//web-assets-in.bmscdn.com/chunks/js/runtime.3e1df9c1.js"/><link data-chunk="app" rel="preload" as="script" href="//web-assets-in.bmscdn.com/chunks/js/vendor-primary.7ef97d4e.js"/><link data-chunk="app" rel="preload" as="script" href="//web-assets-in.bmscdn.com/chunks/js/vendor-secondary.9c3d10ce.js"/><link data-chunk="app" rel="preload" as="script" href="//web-assets-in.bmscdn.com/chunks/js/app.179bd3db.js"/><link data-chunk="app-venue-showtimes-functional-index" rel="preload" as="script" href="//web-assets-in.bmscdn.com/chunks/js/common-code.748639c9.js"/><link data-chunk="app-venue-showtimes-functional-index" rel="preload" as="script" href="//web-assets-in.bmscdn.com/chunks/js/app-venue-showtimes-functional.0534f704.js"/><script type="application/ld+json">{"@context":"http://schema.org","@type":"WebSite","name":"BookMyShow","url":"https://in.bookmyshow.com/"}</script><script type="application/ld+json">{"@context":"http://schema.org","@type":"Organization","url":"https://in.bookmyshow.com/","logo":"https://in.bmscdn.com/bmsin/new/BMS_logo_new.png","name":"BookMyShow","sameAs":["https://www.facebook.com/BookMyShowIN","http://www.twitter.com/BookMyShow/","http://www.youtube.com/user/BookMyShow/","http://pinterest.com/bookmyshow/","https://plus.google.com/110517543803442814698/","http://www.linkedin.com/company/bookmyshow/"],"contactPoint":[{"@type":"ContactPoint","telephone":"+9122 6144 5050","contactType":"customer service","areaServed":"IN","availableLanguage":["English","Hindi","Marathi","Tamil","Telugu","Kannada","Gujarati","Punjabi"]}]}</script><script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+		new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+		j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=false;j.defer=true;j.src=
+		'//www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+		})(window,document,'script','dataLayer','GTM-NJL2Q2Q');</script><noscript><iframe src="//www.googletagmanager.com/ns.html?id=GTM-NJL2Q2Q" height="0" width="0" title="gtm" style="display:none;visibility:hidden"></iframe></noscript><script>
+			const fetchBrowserFingerprintId = () => {
+				branch.getBrowserFingerprintId((error, fingerprintId) => {
+					if (error) {
+						return;
+					}
+					window.fingerPrintId = fingerprintId;
+					localStorage.setItem('fingerPrintId', fingerprintId);
+				})
+			}
+
+			const initializeBranch = (shouldRetry = false) => {
+				branch.init('key_live_fbu2mYMpaA235RDq42UTXcejtso3tHqR', (error, data) => {
+					if (data && !error) {
+						fetchBrowserFingerprintId();
+					} else if(shouldRetry) {
+						initializeBranch();
+					}
+				})
+			}
+
+			/** initialize Branch */
+			(function(b,r,a,n,c,h,_,s,d,k){
+			if(!b[n]||!b[n]._q){
+				for(;s<_.length;)c(h,_[s++]);
+				d=r.createElement(a);
+				d.defer=1;
+				d.src="https://cdn.branch.io/branch-latest.min.js";
+				d.onload = function () {
+					/** initialize branch after SDK loads */
+					initializeBranch(true)
+				};
+				k=r.getElementsByTagName(a)[0];
+				k.parentNode.insertBefore(d,k);
+				b[n]=h
+			}
+			})(window,document,"script","branch",function(b,r){
+			b[r]=function(){
+				b._q.push([r,arguments])
+			}
+			},{ _q:[], _v:1 },
+			"addListener banner closeBanner closeJourney data deepview deepviewCta first init link logout removeListener setBranchViewData setIdentity track trackCommerceEvent logEvent disableTracking getBrowserFingerprintId crossPlatformIds lastAttributedTouchData setAPIResponseCallback qrCode"
+			.split(" "), 0);</script><script>window.currentDateTime ="2026-08-02T06:42:36.145Z"</script><style data-styled="" data-styled-version="6.1.19">.gSmPIH{max-height:400px;min-height:400px;max-width:790px;min-width:790px;background:#F5F5F5;border-radius:8px;position:relative;z-index:1;}/*!sc*/
+data-styled.g23[id="sc-eykeme-0"]{content:"gSmPIH,"}/*!sc*/
+.fOkWRi{border-radius:8px;transition:all 0.5s;width:100%;min-height:inherit;max-height:inherit;opacity:0;object-fit:cover;}/*!sc*/
+data-styled.g24[id="sc-eykeme-1"]{content:"fOkWRi,"}/*!sc*/
+.jakiuZ{opacity:1;position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);display:flex;justify-content:center;align-items:center;}/*!sc*/
+data-styled.g25[id="sc-eykeme-2"]{content:"jakiuZ,"}/*!sc*/
+*{-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;outline:none;}/*!sc*/
+* ::-webkit-scrollbar{width:0;height:0;background:transparent;}/*!sc*/
+body{font-family:'Roboto',sans-serif;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;color:#333333;user-select:none;-webkit-touch-callout:none;-webkit-tap-highlight-color:rgb(0 0 0 / 0%);}/*!sc*/
+@media (max-width:768px){body{overflow-y:scroll;}}/*!sc*/
+article,aside,details,figcaption,figure,footer,header,hgroup,main,nav,section,summary{display:block;}/*!sc*/
+audio,canvas,video{display:inline-block;}/*!sc*/
+audio:not([controls]){display:none;height:0;}/*!sc*/
+[hidden]{display:none;}/*!sc*/
+html{font-family:sans-serif;-webkit-text-size-adjust:1
